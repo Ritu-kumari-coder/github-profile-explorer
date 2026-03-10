@@ -6,14 +6,14 @@ A responsive React application that allows users to search for GitHub profiles a
 
 ## Live Demo
 
-🔗 **Live Demo:** https://your-demo-link.vercel.app
+🔗 **Live Demo:** https://github-profile-explorer-one.vercel.app/
 💻 **Source Code:** https://github.com/Ritu-kumari-coder/github-profile-explorer
 
 ---
 
-![Project Screenshot](./assets/screenshot.png)
-
 ## Overview
+
+![Project Screenshot](./assets/screenshot.png)
 
 GitHub Profile Explorer allows users to quickly search for any GitHub user and view important profile information along with their latest repositories. The application fetches real-time data from the GitHub API and presents it in a clean and responsive UI.
 
