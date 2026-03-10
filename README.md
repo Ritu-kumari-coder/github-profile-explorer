@@ -11,6 +11,8 @@ A responsive React application that allows users to search for GitHub profiles a
 
 ---
 
+![Project Screenshot](./assets/screenshot.png)
+
 ## Overview
 
 GitHub Profile Explorer allows users to quickly search for any GitHub user and view important profile information along with their latest repositories. The application fetches real-time data from the GitHub API and presents it in a clean and responsive UI.
@@ -75,7 +77,7 @@ src
 Clone the repository
 
 ```
-git clone https://github.com/your-username/github-profile-explorer.git
+git clone https://github.com/Ritu-kumari-coder/github-profile-explorer.git
 ```
 
 Install dependencies
@@ -100,4 +102,4 @@ This project was inspired by a coding challenge from devChallenges.io. The UI an
 
 ## Author
 
-GitHub: https://github.com/your-username
+GitHub: https://github.com/Ritu-kumari-coder
